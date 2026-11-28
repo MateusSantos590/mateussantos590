@@ -1,0 +1,38 @@
+name: Gerar README
+
+# Roda sempre que profile.toml ou o script mudarem, e também sob demanda
+# (aba Actions > Gerar README > Run workflow).
+on:
+  push:
+    paths:
+      - "profile.toml"
+      - "scripts/gerar_readme.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Gerar README.md a partir do profile.toml
+        run: python scripts/gerar_readme.py
+
+      - name: Commitar se mudou
+        run: |
+          if git diff --quiet README.md; then
+            echo "README já está atualizado."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Atualiza README a partir do profile.toml"
+          git push

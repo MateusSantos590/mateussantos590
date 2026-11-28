@@ -1,0 +1,210 @@
+# =====================================================================
+#  PERFIL DO GITHUB — arquivo de configuração
+#
+#  Este é o ÚNICO arquivo que você precisa editar.
+#  O README.md é gerado a partir daqui pelo script scripts/gerar_readme.py.
+#
+#  Como funciona:
+#   1. Edite este arquivo (direto no GitHub mesmo, pelo lápis ✏️).
+#   2. Faça commit. O GitHub Actions roda o script e atualiza o README sozinho.
+#   3. Para testar localmente:  python scripts/gerar_readme.py
+#
+#  Regras do formato TOML (o básico):
+#   - Texto vai entre aspas: "assim"
+#   - Listas vão entre colchetes: ["a", "b"]
+#   - [[algo]] (colchete duplo) = um item de uma lista. Copie o bloco
+#     inteiro para adicionar mais um item (projeto, ferramenta, link...).
+# =====================================================================
+
+
+# ---------------------------------------------------------------------
+#  IDENTIDADE
+# ---------------------------------------------------------------------
+[perfil]
+usuario_github = "MateusSantos590"
+nome           = "Mateus Santos Telles"
+titulo         = "Dados, BI e Automação"
+
+# Frases que aparecem "digitando" abaixo do banner (quantas quiser).
+frases = [
+  "Analista de Dados em formação",
+  "Python, SQL, Power BI e ETL",
+  "Transformando dados em decisão",
+]
+
+
+# ---------------------------------------------------------------------
+#  TEMA — cores em hexadecimal, SEM o "#"
+#  Dica: escolha cores em https://coolors.co e cole o código aqui.
+# ---------------------------------------------------------------------
+[tema]
+cor_escura   = "0f2027"   # fundo do banner (modo escuro) e do streak
+cor_media    = "2c5364"   # segunda cor do degradê, texto digitando
+cor_destaque = "3ddc97"   # botão do portfólio e detalhes
+cor_clara    = "e8f1f2"   # banner no modo claro do GitHub
+cor_digitando = "3a9fb5"  # texto que aparece digitando (legível no claro e no escuro)
+fonte_digitando = "Fira Code"
+
+# Estilo dos selos: "for-the-badge" (grande), "flat-square" (discreto),
+# "flat" ou "plastic".
+estilo_selo = "for-the-badge"
+
+# Formato do banner: waving, wave, egg, shark, slice, rect, soft, rounded,
+# cylinder, venom, transparent.
+formato_banner = "waving"
+
+
+# ---------------------------------------------------------------------
+#  LINKS / CONTATO
+#  "logo" = nome do ícone em https://simpleicons.org (minúsculo, sem espaço)
+# ---------------------------------------------------------------------
+[[links]]
+nome = "Portfólio"
+url  = "https://mateussantos590.github.io"
+logo = "googlechrome"
+cor  = "3ddc97"
+cor_logo = "0a0e14"
+
+[[links]]
+nome = "LinkedIn"
+url  = "https://www.linkedin.com/in/mateus-santos-telles-0526ba302/"
+cor  = "0A66C2"
+
+[[links]]
+nome = "Email"
+url  = "mailto:mateussantos147854@gmail.com"
+logo = "gmail"
+cor  = "2C5364"
+
+[[links]]
+nome = "Instagram"
+url  = "https://instagram.com/mateus360_santos"
+logo = "instagram"
+cor  = "E4405F"
+
+
+# ---------------------------------------------------------------------
+#  SOBRE MIM
+# ---------------------------------------------------------------------
+[sobre]
+texto = """
+Estudante de **Análise e Desenvolvimento de Sistemas** construindo carreira em **Dados**.
+Meu trabalho é pegar dados brutos e transformar em informação que ajuda pessoas e negócios a decidir melhor, e provar isso com projetos reais, não só teoria.
+"""
+
+# Ficha rápida: cada linha vira uma linha da tabela "Em resumo".
+[[sobre.ficha]]
+rotulo = "Formação"
+valor  = "ADS na UNG, 3º semestre"
+
+[[sobre.ficha]]
+rotulo = "Agora"
+valor  = "Fundador da **NexaData Insights**: dashboards, landing pages e automação via WhatsApp para pequenos negócios"
+
+[[sobre.ficha]]
+rotulo = "Buscando"
+valor  = "Vaga de **Analista de Dados / BI Jr.**"
+
+[[sobre.ficha]]
+rotulo = "Local"
+valor  = "São Paulo, Brasil"
+
+[[sobre.ficha]]
+rotulo = "Fale comigo sobre"
+valor  = "Python, SQL, ETL, Power BI e automação com IA"
+
+
+# ---------------------------------------------------------------------
+#  FERRAMENTAS
+#  Cada [[ferramentas]] é uma categoria. Em "itens", cada ferramenta é:
+#     { nome = "...", logo = "slug-do-simpleicons", cor = "hex" }
+#  "logo" e "cor" são opcionais. Sem logo, o selo aparece só com texto.
+#  Procure logos e cores oficiais em https://simpleicons.org
+# ---------------------------------------------------------------------
+[[ferramentas]]
+categoria = "Análise e BI"
+itens = [
+  { nome = "Python",     logo = "python",     cor = "3776AB" },
+  { nome = "Pandas",     logo = "pandas",     cor = "150458" },
+  { nome = "NumPy",      logo = "numpy",      cor = "013243" },
+  { nome = "Power BI",                        cor = "F2C811", cor_logo = "000000" },
+  { nome = "Metabase",   logo = "metabase",   cor = "509EE3" },
+  { nome = "Excel",                           cor = "217346" },
+  { nome = "Matplotlib",                      cor = "11557C" },
+]
+
+[[ferramentas]]
+categoria = "Dados e ETL"
+itens = [
+  { nome = "SQL",        logo = "postgresql", cor = "336791" },
+  { nome = "PostgreSQL", logo = "postgresql", cor = "4169E1" },
+  { nome = "SQLite",     logo = "sqlite",     cor = "003B57" },
+  { nome = "APIs REST",  logo = "fastapi",    cor = "009688" },
+  { nome = "Web Scraping",                    cor = "2C5364" },
+]
+
+[[ferramentas]]
+categoria = "Automação e IA"
+itens = [
+  { nome = "n8n",            logo = "n8n",      cor = "EA4B71" },
+  { nome = "Evolution API",  logo = "whatsapp", cor = "25D366" },
+  { nome = "Agentes de IA",  logo = "anthropic", cor = "191919" },
+  { nome = "Prompt Engineering",                cor = "2C5364" },
+]
+
+[[ferramentas]]
+categoria = "Desenvolvimento"
+itens = [
+  { nome = "FastAPI",  logo = "fastapi",  cor = "009688" },
+  { nome = "Git",      logo = "git",      cor = "F05032" },
+  { nome = "GitHub",   logo = "github",   cor = "181717" },
+  { nome = "VS Code",                     cor = "007ACC" },
+  { nome = "Jupyter",  logo = "jupyter",  cor = "F37626" },
+  { nome = "HTML",     logo = "html5",    cor = "E34F26" },
+  { nome = "CSS",      logo = "css",      cor = "1572B6" },
+  { nome = "JavaScript", logo = "javascript", cor = "F7DF1E", cor_logo = "000000" },
+]
+
+
+# ---------------------------------------------------------------------
+#  PROJETOS
+#  destaque = true  -> aparece grande, ocupando a largura toda (use em 1 ou 2)
+#  destaque = false -> aparece em grade de duas colunas
+#  "resultado" é opcional. Coloque só números REAIS do projeto.
+# ---------------------------------------------------------------------
+[[projetos]]
+titulo    = "ENEM 2023: Análise Socioeconômica"
+descricao = "Investigação da relação entre contexto socioeconômico e desempenho em uma base com mais de 3 milhões de registros. Limpeza, seleção de variáveis, estatística descritiva, análise exploratória, correlação e dashboard no Power BI."
+resultado = "Correlação de **0,71** entre renda familiar per capita e nota de Matemática."
+tags      = ["Python", "Pandas", "NumPy", "SQL", "Power BI", "Seaborn"]
+repo      = "Projeto_analise_dados-desigualdade_educacional_no_brasil_ENEM23"
+destaque  = true
+
+[[projetos]]
+titulo    = "Flappy Bird Custom Deluxe"
+descricao = "Jogo em Python com temas visuais, moedas, power-ups, skins, som sintetizado proceduralmente e salvamento persistente. Documentado com README e CHANGELOG como um produto real."
+tags      = ["Python", "Pygame"]
+repo      = "Game_Flappy-Bird-Custom"
+destaque  = false
+
+[[projetos]]
+titulo    = "Controle de Senhas"
+descricao = "Gerenciador de senhas em Python com foco em segurança e praticidade no dia a dia."
+tags      = ["Python"]
+repo      = "Controle-de-senhas"
+destaque  = false
+
+
+# ---------------------------------------------------------------------
+#  ATIVIDADE (widgets externos) — true para mostrar, false para esconder
+# ---------------------------------------------------------------------
+[atividade]
+mostrar_streak = true
+mostrar_contador_visitas = true
+
+
+# ---------------------------------------------------------------------
+#  RODAPÉ
+# ---------------------------------------------------------------------
+[rodape]
+frase = "Aberto a oportunidades em Dados e BI. Vamos conversar?"
